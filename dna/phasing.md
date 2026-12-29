@@ -17,7 +17,10 @@ Current reading:
 - 60/360 as the fractional anchor (60 ÷ 360 = 1/6), tying the phase division back to the 6
 - 9° remains the applied phase offset on this structure
 
-All kept in DNA so the series-parallel swarm matrix uses the same coordination rule. Update the Box and phone view once the mapping is confirmed.
+## Future Application
+This same series-parallel matrix and phasing DNA (9° on 60 & 360, 6 6 360, 6 60/360) is intended to be used one day on a flying saucer.
+
+The coordination pattern stays reusable so it can move from the current phone/swarm Bitcoin miner asset into that larger system without rewriting the core rules.
 
 ## Reuse
 Store improved versions here and commit to Eve_hisai for next builds.

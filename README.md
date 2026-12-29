@@ -19,10 +19,7 @@ Phone-first. DNA / Box / Line framing. Honest, direct, no runaround. Deployable 
 3. Join as a participant (phone as coordinator/dashboard; actual hashing on proper hardware).
 4. View the linked stock asset side of the Eve portfolio.
 
-## Next
-- Architecture for series-parallel matrix coordination
-- Phone UI for matrix view + stock portfolio
-- Pool-style hashrate aggregation and reward math
-- Vercel deploy for immediate phone access
+## Long-term
+The series-parallel swarm matrix and its phasing DNA are designed so the same pattern can later be used on a flying saucer.
 
 Built with Eve. Learning every time.
