@@ -8,11 +8,14 @@
 ## Phasing Detail (user-specified)
 Using **phased 9° phase on 60 & 360**.
 
-- 360° full cycle reference
-- 60 as base division or frequency-related anchor (e.g., 60 segments of 6°, or 60Hz electrical context if power-related)
-- 9° phase offsets applied across matrix nodes or groups
+Latest refinement: **6 6 360**
 
-This phasing is part of the coordination DNA so the swarm stays aligned without collisions or dead zones. Exact implementation (timing offsets, nonce distribution, power phase, or signal phase) to be refined in next DNA update once more detail is given.
+Interpretation pending exact mapping:
+- Possible 6° steps or 6-unit groups
+- Dual 6 references (perhaps two axes or two layers) on the 360° cycle
+- Or 6×6 sub-matrix elements within the larger series-parallel swarm
+
+This stays in the DNA so the coordination pattern is preserved and improved. Confirm or expand the numbers when ready and I’ll update the sealed Box routes and phone Line accordingly.
 
 ## Reuse
 Store improved versions here and commit to Eve_hisai for next builds.
